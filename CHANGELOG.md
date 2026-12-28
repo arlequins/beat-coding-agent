@@ -2,6 +2,14 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.8](https://github.com/arlequins/beat-coding-agent/compare/v0.2.7...v0.2.8) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** address dependency security alerts ([#33](https://github.com/arlequins/beat-coding-agent/issues/33)) ([e7e3391](https://github.com/arlequins/beat-coding-agent/commit/e7e339163ad8da935d57f2c39ca235dfbc444cc9))
+* **deps:** secure remaining dependencies ([#35](https://github.com/arlequins/beat-coding-agent/issues/35)) ([3a2dc1e](https://github.com/arlequins/beat-coding-agent/commit/3a2dc1eaace90f0559978ced79e021b9a1ffb578))
+
 ## [0.2.7](https://github.com/arlequins/beat-coding-agent/compare/v0.2.6...v0.2.7) (2026-12-12)
 
 
